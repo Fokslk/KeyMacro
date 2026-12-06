@@ -1,0 +1,987 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About_Build" xml:space="preserve">
+    <value>Build</value>
+  </data>
+  <data name="About_Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="About_Copyright" xml:space="preserve">
+    <value>© 2026 KeyMacro</value>
+  </data>
+  <data name="About_DataLocation" xml:space="preserve">
+    <value>Data folder</value>
+  </data>
+  <data name="About_Description" xml:space="preserve">
+    <value>Local macro recorder for Windows.</value>
+  </data>
+  <data name="About_License" xml:space="preserve">
+    <value>MIT License</value>
+  </data>
+  <data name="About_Privacy" xml:space="preserve">
+    <value>The app uses no network, telemetry or accounts. All data is stored locally.</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>About KeyMacro</value>
+  </data>
+  <data name="About_Version" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="App_StartFailed" xml:space="preserve">
+    <value>KeyMacro could not start: {0}</value>
+  </data>
+  <data name="App_Title" xml:space="preserve">
+    <value>KeyMacro</value>
+  </data>
+  <data name="App_UnexpectedError" xml:space="preserve">
+    <value>An unexpected error occurred: {0}</value>
+  </data>
+  <data name="Common_Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Common_Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="Common_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Common_Down" xml:space="preserve">
+    <value>Down</value>
+  </data>
+  <data name="Common_Error" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="Common_Information" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="Common_JsonFilter" xml:space="preserve">
+    <value>JSON files (*.json)|*.json|All files (*.*)|*.*</value>
+  </data>
+  <data name="Common_No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="Common_NotSet" xml:space="preserve">
+    <value>Not set</value>
+  </data>
+  <data name="Common_Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common_Remove" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="Common_Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Common_Up" xml:space="preserve">
+    <value>Up</value>
+  </data>
+  <data name="Common_Warning" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="Common_Yes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="Data_SaveError" xml:space="preserve">
+    <value>Could not save macros: {0}</value>
+  </data>
+  <data name="Hotkey_None" xml:space="preserve">
+    <value>Not set</value>
+  </data>
+  <data name="Hotkey_Press" xml:space="preserve">
+    <value>Press a combination</value>
+  </data>
+  <data name="Hotkey_TabInvalid" xml:space="preserve">
+    <value>Tab cannot be used in a hotkey. Press another key.</value>
+  </data>
+  <data name="Key_Add" xml:space="preserve">
+    <value>Num +</value>
+  </data>
+  <data name="Key_Alt" xml:space="preserve">
+    <value>Alt</value>
+  </data>
+  <data name="Key_Apps" xml:space="preserve">
+    <value>Menu</value>
+  </data>
+  <data name="Key_Backspace" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="Key_CapsLock" xml:space="preserve">
+    <value>Caps Lock</value>
+  </data>
+  <data name="Key_Control" xml:space="preserve">
+    <value>Ctrl</value>
+  </data>
+  <data name="Key_Ctrl" xml:space="preserve">
+    <value>Ctrl</value>
+  </data>
+  <data name="Key_Decimal" xml:space="preserve">
+    <value>Num .</value>
+  </data>
+  <data name="Key_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Key_Divide" xml:space="preserve">
+    <value>Num /</value>
+  </data>
+  <data name="Key_Down" xml:space="preserve">
+    <value>Down</value>
+  </data>
+  <data name="Key_End" xml:space="preserve">
+    <value>End</value>
+  </data>
+  <data name="Key_Enter" xml:space="preserve">
+    <value>Enter</value>
+  </data>
+  <data name="Key_Escape" xml:space="preserve">
+    <value>Esc</value>
+  </data>
+  <data name="Key_Home" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="Key_Insert" xml:space="preserve">
+    <value>Insert</value>
+  </data>
+  <data name="Key_LAlt" xml:space="preserve">
+    <value>Left Alt</value>
+  </data>
+  <data name="Key_LControl" xml:space="preserve">
+    <value>Left Ctrl</value>
+  </data>
+  <data name="Key_LShift" xml:space="preserve">
+    <value>Left Shift</value>
+  </data>
+  <data name="Key_LWin" xml:space="preserve">
+    <value>Win</value>
+  </data>
+  <data name="Key_Left" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="Key_Multiply" xml:space="preserve">
+    <value>Num *</value>
+  </data>
+  <data name="Key_Num0" xml:space="preserve">
+    <value>Num 0</value>
+  </data>
+  <data name="Key_Num1" xml:space="preserve">
+    <value>Num 1</value>
+  </data>
+  <data name="Key_Num2" xml:space="preserve">
+    <value>Num 2</value>
+  </data>
+  <data name="Key_Num3" xml:space="preserve">
+    <value>Num 3</value>
+  </data>
+  <data name="Key_Num4" xml:space="preserve">
+    <value>Num 4</value>
+  </data>
+  <data name="Key_Num5" xml:space="preserve">
+    <value>Num 5</value>
+  </data>
+  <data name="Key_Num6" xml:space="preserve">
+    <value>Num 6</value>
+  </data>
+  <data name="Key_Num7" xml:space="preserve">
+    <value>Num 7</value>
+  </data>
+  <data name="Key_Num8" xml:space="preserve">
+    <value>Num 8</value>
+  </data>
+  <data name="Key_Num9" xml:space="preserve">
+    <value>Num 9</value>
+  </data>
+  <data name="Key_NumLock" xml:space="preserve">
+    <value>Num Lock</value>
+  </data>
+  <data name="Key_PageDown" xml:space="preserve">
+    <value>Page Down</value>
+  </data>
+  <data name="Key_PageUp" xml:space="preserve">
+    <value>Page Up</value>
+  </data>
+  <data name="Key_Pause" xml:space="preserve">
+    <value>Pause</value>
+  </data>
+  <data name="Key_Plus" xml:space="preserve">
+    <value>Plus</value>
+  </data>
+  <data name="Key_PrintScreen" xml:space="preserve">
+    <value>Print Screen</value>
+  </data>
+  <data name="Key_RAlt" xml:space="preserve">
+    <value>Right Alt</value>
+  </data>
+  <data name="Key_RControl" xml:space="preserve">
+    <value>Right Ctrl</value>
+  </data>
+  <data name="Key_RShift" xml:space="preserve">
+    <value>Right Shift</value>
+  </data>
+  <data name="Key_RWin" xml:space="preserve">
+    <value>Win</value>
+  </data>
+  <data name="Key_Right" xml:space="preserve">
+    <value>Right</value>
+  </data>
+  <data name="Key_ScrollLock" xml:space="preserve">
+    <value>Scroll Lock</value>
+  </data>
+  <data name="Key_Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Key_Sleep" xml:space="preserve">
+    <value>Sleep</value>
+  </data>
+  <data name="Key_Space" xml:space="preserve">
+    <value>Space</value>
+  </data>
+  <data name="Key_Subtract" xml:space="preserve">
+    <value>Num -</value>
+  </data>
+  <data name="Key_Tab" xml:space="preserve">
+    <value>Tab</value>
+  </data>
+  <data name="Key_Up" xml:space="preserve">
+    <value>Up</value>
+  </data>
+  <data name="Key_Win" xml:space="preserve">
+    <value>Win</value>
+  </data>
+  <data name="Main_AddClick" xml:space="preserve">
+    <value>Click</value>
+  </data>
+  <data name="Main_AddDelay" xml:space="preserve">
+    <value>Delay</value>
+  </data>
+  <data name="Main_AddKey" xml:space="preserve">
+    <value>Key</value>
+  </data>
+  <data name="Main_AddText" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="Main_AllSaved" xml:space="preserve">
+    <value>All changes saved</value>
+  </data>
+  <data name="Main_ClearSearch" xml:space="preserve">
+    <value>Clear search</value>
+  </data>
+  <data name="Main_ConfirmDeleteText" xml:space="preserve">
+    <value>Delete "{0}"? This cannot be undone.</value>
+  </data>
+  <data name="Main_ConfirmDeleteTitle" xml:space="preserve">
+    <value>Delete macro?</value>
+  </data>
+  <data name="Main_CopyName" xml:space="preserve">
+    <value>{0} — copy</value>
+  </data>
+  <data name="Main_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Main_Disabled" xml:space="preserve">
+    <value>Disabled</value>
+  </data>
+  <data name="Main_Duplicate" xml:space="preserve">
+    <value>Duplicate</value>
+  </data>
+  <data name="Main_EditClickHint" xml:space="preserve">
+    <value>A mouse click can be moved or deleted, but not edited. Record again or add a new click.</value>
+  </data>
+  <data name="Main_EditStep" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="Main_EditStepHint" xml:space="preserve">
+    <value>Double-click a step to edit it.</value>
+  </data>
+  <data name="Main_Enabled" xml:space="preserve">
+    <value>Enabled</value>
+  </data>
+  <data name="Main_Export" xml:space="preserve">
+    <value>Export</value>
+  </data>
+  <data name="Main_ExportDone" xml:space="preserve">
+    <value>Saved to {0}</value>
+  </data>
+  <data name="Main_ExportMacroTitle" xml:space="preserve">
+    <value>Export macro</value>
+  </data>
+  <data name="Main_ExportTitle" xml:space="preserve">
+    <value>Export library</value>
+  </data>
+  <data name="Main_HookFailed" xml:space="preserve">
+    <value>Input hooks are unavailable: {0}. Recording will not work.</value>
+  </data>
+  <data name="Main_Hotkey" xml:space="preserve">
+    <value>Hotkey</value>
+  </data>
+  <data name="Main_HotkeyConflict" xml:space="preserve">
+    <value>The hotkey {0} is already used by another program.</value>
+  </data>
+  <data name="Main_HotkeyHint" xml:space="preserve">
+    <value>Press a combination</value>
+  </data>
+  <data name="Main_HotkeyInvalid" xml:space="preserve">
+    <value>Could not assign the hotkey.</value>
+  </data>
+  <data name="Main_HotkeyServiceFailed" xml:space="preserve">
+    <value>Global hotkeys are unavailable: {0}.</value>
+  </data>
+  <data name="Main_Import" xml:space="preserve">
+    <value>Import</value>
+  </data>
+  <data name="Main_ImportConfirm" xml:space="preserve">
+    <value>Add {0} to the library?</value>
+  </data>
+  <data name="Main_ImportCount_Few" xml:space="preserve">
+    <value>{0} macros</value>
+  </data>
+  <data name="Main_ImportCount_Many" xml:space="preserve">
+    <value>{0} macros</value>
+  </data>
+  <data name="Main_ImportCount_One" xml:space="preserve">
+    <value>{0} macro</value>
+  </data>
+  <data name="Main_ImportDone" xml:space="preserve">
+    <value>Imported: {0}.</value>
+  </data>
+  <data name="Main_ImportEmpty" xml:space="preserve">
+    <value>The file contains no macros.</value>
+  </data>
+  <data name="Main_ImportInvalid" xml:space="preserve">
+    <value>The file is not a valid KeyMacro JSON file.</value>
+  </data>
+  <data name="Main_ImportSkipped" xml:space="preserve">
+    <value>Skipped entries: {0}.</value>
+  </data>
+  <data name="Main_ImportTitle" xml:space="preserve">
+    <value>Import macros</value>
+  </data>
+  <data name="Main_Library" xml:space="preserve">
+    <value>Library</value>
+  </data>
+  <data name="Main_LibraryHint" xml:space="preserve">
+    <value>Stored on this PC</value>
+  </data>
+  <data name="Main_Macro" xml:space="preserve">
+    <value>Macro</value>
+  </data>
+  <data name="Main_MacroHotkeyConflict" xml:space="preserve">
+    <value>"{0}": the hotkey {1} is already used.</value>
+  </data>
+  <data name="Main_Macros" xml:space="preserve">
+    <value>Macros</value>
+  </data>
+  <data name="Main_MacrosCount_Few" xml:space="preserve">
+    <value>{0} macros</value>
+  </data>
+  <data name="Main_MacrosCount_Many" xml:space="preserve">
+    <value>{0} macros</value>
+  </data>
+  <data name="Main_MacrosCount_One" xml:space="preserve">
+    <value>{0} macro</value>
+  </data>
+  <data name="Main_MoveDown" xml:space="preserve">
+    <value>Move down</value>
+  </data>
+  <data name="Main_MoveUp" xml:space="preserve">
+    <value>Move up</value>
+  </data>
+  <data name="Main_Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Main_New" xml:space="preserve">
+    <value>New macro</value>
+  </data>
+  <data name="Main_NewMacroName" xml:space="preserve">
+    <value>New macro</value>
+  </data>
+  <data name="Main_NoMacros" xml:space="preserve">
+    <value>No macros yet</value>
+  </data>
+  <data name="Main_NoMacrosHint" xml:space="preserve">
+    <value>Click Record to create your first macro.</value>
+  </data>
+  <data name="Main_NoSearchResults" xml:space="preserve">
+    <value>Nothing found</value>
+  </data>
+  <data name="Main_NoSelection" xml:space="preserve">
+    <value>Select a macro on the left</value>
+  </data>
+  <data name="Main_NoSelectionHint" xml:space="preserve">
+    <value>Create a macro or pick one in the list.</value>
+  </data>
+  <data name="Main_NoSteps" xml:space="preserve">
+    <value>No steps yet</value>
+  </data>
+  <data name="Main_NoStepsHint" xml:space="preserve">
+    <value>Record a macro or add steps with the buttons above.</value>
+  </data>
+  <data name="Main_NothingToPlay" xml:space="preserve">
+    <value>The macro has no actions.</value>
+  </data>
+  <data name="Main_Parameters" xml:space="preserve">
+    <value>Parameters</value>
+  </data>
+  <data name="Main_Play" xml:space="preserve">
+    <value>Play</value>
+  </data>
+  <data name="Main_PlaybackAccessDenied" xml:space="preserve">
+    <value>Windows blocked the input. The active window is probably running as administrator.</value>
+  </data>
+  <data name="Main_PlaybackError" xml:space="preserve">
+    <value>Playback error: {0}</value>
+  </data>
+  <data name="Main_PlaybackInfinite" xml:space="preserve">
+    <value>Pass {0}</value>
+  </data>
+  <data name="Main_PlaybackPass" xml:space="preserve">
+    <value>Pass {0} of {1}</value>
+  </data>
+  <data name="Main_PlaybackValidation" xml:space="preserve">
+    <value>The macro cannot be played.</value>
+  </data>
+  <data name="Main_Record" xml:space="preserve">
+    <value>Record</value>
+  </data>
+  <data name="Main_RecordEmpty" xml:space="preserve">
+    <value>Nothing was recorded. The macro was not created.</value>
+  </data>
+  <data name="Main_RecordName" xml:space="preserve">
+    <value>Recording {0}</value>
+  </data>
+  <data name="Main_RecordSaved" xml:space="preserve">
+    <value>Created macro "{0}".</value>
+  </data>
+  <data name="Main_RecordingError" xml:space="preserve">
+    <value>Could not start recording: {0}</value>
+  </data>
+  <data name="Main_RecordingEvents_Few" xml:space="preserve">
+    <value>{0} actions</value>
+  </data>
+  <data name="Main_RecordingEvents_Many" xml:space="preserve">
+    <value>{0} actions</value>
+  </data>
+  <data name="Main_RecordingEvents_One" xml:space="preserve">
+    <value>{0} action</value>
+  </data>
+  <data name="Main_RemoveStep" xml:space="preserve">
+    <value>Remove step</value>
+  </data>
+  <data name="Main_Repeat" xml:space="preserve">
+    <value>Repeat</value>
+  </data>
+  <data name="Main_RepeatCount" xml:space="preserve">
+    <value>N times</value>
+  </data>
+  <data name="Main_RepeatCountLabel" xml:space="preserve">
+    <value>Count</value>
+  </data>
+  <data name="Main_RepeatInfinite" xml:space="preserve">
+    <value>Infinite</value>
+  </data>
+  <data name="Main_RepeatInfiniteShort" xml:space="preserve">
+    <value>∞</value>
+  </data>
+  <data name="Main_RepeatOnce" xml:space="preserve">
+    <value>Once</value>
+  </data>
+  <data name="Main_Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Main_SaveFailed" xml:space="preserve">
+    <value>Could not save changes</value>
+  </data>
+  <data name="Main_Search" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="Main_SearchHint" xml:space="preserve">
+    <value>Search by name</value>
+  </data>
+  <data name="Main_SelectFirst" xml:space="preserve">
+    <value>Select a macro first.</value>
+  </data>
+  <data name="Main_Speed" xml:space="preserve">
+    <value>Speed</value>
+  </data>
+  <data name="Main_StartDelay" xml:space="preserve">
+    <value>Start delay, ms</value>
+  </data>
+  <data name="Main_StatusHint" xml:space="preserve">
+    <value>F12 stops recording and playback · Ctrl+N new macro · Ctrl+S saves</value>
+  </data>
+  <data name="Main_StatusHintFormat" xml:space="preserve">
+    <value>{0} stops recording and playback · Ctrl+S saves</value>
+  </data>
+  <data name="Main_StatusHintNoPanic" xml:space="preserve">
+    <value>Stop recording or playback from the window · Ctrl+S saves</value>
+  </data>
+  <data name="Main_StatusPlaybackDone" xml:space="preserve">
+    <value>Playback finished</value>
+  </data>
+  <data name="Main_StatusPlaybackStopped" xml:space="preserve">
+    <value>Playback stopped</value>
+  </data>
+  <data name="Main_StatusPlaying" xml:space="preserve">
+    <value>Playing…</value>
+  </data>
+  <data name="Main_StatusReady" xml:space="preserve">
+    <value>Ready</value>
+  </data>
+  <data name="Main_StatusRecording" xml:space="preserve">
+    <value>Recording…</value>
+  </data>
+  <data name="Main_StatusSaved" xml:space="preserve">
+    <value>Saved</value>
+  </data>
+  <data name="Main_Steps" xml:space="preserve">
+    <value>Steps</value>
+  </data>
+  <data name="Main_StepsCount_Few" xml:space="preserve">
+    <value>{0} steps</value>
+  </data>
+  <data name="Main_StepsCount_Many" xml:space="preserve">
+    <value>{0} steps</value>
+  </data>
+  <data name="Main_StepsCount_One" xml:space="preserve">
+    <value>{0} step</value>
+  </data>
+  <data name="Main_StepsHeaderAction" xml:space="preserve">
+    <value>Action</value>
+  </data>
+  <data name="Main_StepsHeaderDelay" xml:space="preserve">
+    <value>Delay, ms</value>
+  </data>
+  <data name="Main_StepsHeaderIndex" xml:space="preserve">
+    <value>#</value>
+  </data>
+  <data name="Main_StepsHeaderType" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="Main_Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="Main_Subtitle" xml:space="preserve">
+    <value>Keyboard and mouse macro recorder</value>
+  </data>
+  <data name="Main_Summary" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="Main_Title" xml:space="preserve">
+    <value>KeyMacro</value>
+  </data>
+  <data name="Main_Unsaved" xml:space="preserve">
+    <value>Unsaved changes</value>
+  </data>
+  <data name="Main_UntitledMacro" xml:space="preserve">
+    <value>Untitled</value>
+  </data>
+  <data name="Overlay_Actions_Few" xml:space="preserve">
+    <value>{0} actions</value>
+  </data>
+  <data name="Overlay_Actions_Many" xml:space="preserve">
+    <value>{0} actions</value>
+  </data>
+  <data name="Overlay_Actions_One" xml:space="preserve">
+    <value>{0} action</value>
+  </data>
+  <data name="Overlay_Countdown" xml:space="preserve">
+    <value>Starting in {0}</value>
+  </data>
+  <data name="Overlay_Playing" xml:space="preserve">
+    <value>Playing</value>
+  </data>
+  <data name="Overlay_Ready" xml:space="preserve">
+    <value>Get ready…</value>
+  </data>
+  <data name="Overlay_Recording" xml:space="preserve">
+    <value>Recording</value>
+  </data>
+  <data name="Overlay_RecordingStats" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="Overlay_Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="Prompt_Apply" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="Prompt_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Prompt_DelayLabel" xml:space="preserve">
+    <value>Milliseconds:</value>
+  </data>
+  <data name="Prompt_DelayTitle" xml:space="preserve">
+    <value>Delay</value>
+  </data>
+  <data name="Prompt_EmptyText" xml:space="preserve">
+    <value>Text cannot be empty.</value>
+  </data>
+  <data name="Prompt_InvalidNumber" xml:space="preserve">
+    <value>Enter a whole number.</value>
+  </data>
+  <data name="Prompt_KeyClear" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="Prompt_KeyLabel" xml:space="preserve">
+    <value>Press a key or combination:</value>
+  </data>
+  <data name="Prompt_KeyTitle" xml:space="preserve">
+    <value>Key</value>
+  </data>
+  <data name="Prompt_Range" xml:space="preserve">
+    <value>From {0} to {1}</value>
+  </data>
+  <data name="Prompt_TextLabel" xml:space="preserve">
+    <value>Enter text:</value>
+  </data>
+  <data name="Prompt_TextTitle" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="Settings_AutostartError" xml:space="preserve">
+    <value>Could not change autostart: {0}</value>
+  </data>
+  <data name="Settings_AutostartHint" xml:space="preserve">
+    <value>Adds a per-user logon task for this account.</value>
+  </data>
+  <data name="Settings_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Settings_Countdown" xml:space="preserve">
+    <value>Countdown, s</value>
+  </data>
+  <data name="Settings_CountdownHint" xml:space="preserve">
+    <value>Seconds before recording starts.</value>
+  </data>
+  <data name="Settings_Data" xml:space="preserve">
+    <value>Data</value>
+  </data>
+  <data name="Settings_DataHint" xml:space="preserve">
+    <value>Files stay under your Windows profile.</value>
+  </data>
+  <data name="Settings_DataLocation" xml:space="preserve">
+    <value>Data folder</value>
+  </data>
+  <data name="Settings_DefaultSpeed" xml:space="preserve">
+    <value>Default speed</value>
+  </data>
+  <data name="Settings_DefaultSpeedHint" xml:space="preserve">
+    <value>Initial speed for new macros.</value>
+  </data>
+  <data name="Settings_DefaultStartDelay" xml:space="preserve">
+    <value>Default start delay, ms</value>
+  </data>
+  <data name="Settings_DefaultStartDelayHint" xml:space="preserve">
+    <value>Time to switch to the target window.</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="Settings_GeneralHint" xml:space="preserve">
+    <value>Startup, appearance and language.</value>
+  </data>
+  <data name="Settings_HotkeyConflict" xml:space="preserve">
+    <value>The hotkey {0} is already used.</value>
+  </data>
+  <data name="Settings_HotkeyEmptyPanic" xml:space="preserve">
+    <value>The panic key is not set. Playback can only be stopped from the window.</value>
+  </data>
+  <data name="Settings_HotkeyEmptyRecord" xml:space="preserve">
+    <value>The record hotkey is not set. Recording can only be started from the window.</value>
+  </data>
+  <data name="Settings_HotkeySame" xml:space="preserve">
+    <value>The record hotkey and the panic key must be different.</value>
+  </data>
+  <data name="Settings_InvalidNumber" xml:space="preserve">
+    <value>Enter a number from {0} to {1}.</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Settings_LanguageEnglish" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="Settings_LanguageHint" xml:space="preserve">
+    <value>Applied after restarting the app.</value>
+  </data>
+  <data name="Settings_LanguageRussian" xml:space="preserve">
+    <value>Russian</value>
+  </data>
+  <data name="Settings_LanguageSystem" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="Settings_LogsLocation" xml:space="preserve">
+    <value>Logs folder</value>
+  </data>
+  <data name="Settings_MaxDelay" xml:space="preserve">
+    <value>Maximum recorded delay, ms</value>
+  </data>
+  <data name="Settings_MaxDelayHint" xml:space="preserve">
+    <value>Long pauses are capped at this value.</value>
+  </data>
+  <data name="Settings_MinimizeHint" xml:space="preserve">
+    <value>Closing the window keeps KeyMacro in the tray.</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>Minimize to tray</value>
+  </data>
+  <data name="Settings_MouseThreshold" xml:space="preserve">
+    <value>Mouse movement threshold, px</value>
+  </data>
+  <data name="Settings_MouseThresholdHint" xml:space="preserve">
+    <value>Smaller pointer movements are ignored.</value>
+  </data>
+  <data name="Settings_OpenDataFolder" xml:space="preserve">
+    <value>Open data folder</value>
+  </data>
+  <data name="Settings_OpenLogs" xml:space="preserve">
+    <value>Open logs</value>
+  </data>
+  <data name="Settings_PanicHint" xml:space="preserve">
+    <value>Stops recording and playback from any app.</value>
+  </data>
+  <data name="Settings_PanicHotkey" xml:space="preserve">
+    <value>Panic stop</value>
+  </data>
+  <data name="Settings_Playback" xml:space="preserve">
+    <value>Playback</value>
+  </data>
+  <data name="Settings_PlaybackHint" xml:space="preserve">
+    <value>Defaults for new macros and the emergency stop.</value>
+  </data>
+  <data name="Settings_RecordHotkey" xml:space="preserve">
+    <value>Record hotkey</value>
+  </data>
+  <data name="Settings_RecordHotkeyHint" xml:space="preserve">
+    <value>Works from any application.</value>
+  </data>
+  <data name="Settings_RecordMouseMovement" xml:space="preserve">
+    <value>Record mouse movement</value>
+  </data>
+  <data name="Settings_Recording" xml:space="preserve">
+    <value>Recording</value>
+  </data>
+  <data name="Settings_RecordingHint" xml:space="preserve">
+    <value>What gets captured and how recording starts.</value>
+  </data>
+  <data name="Settings_ResetDefaults" xml:space="preserve">
+    <value>Reset to defaults</value>
+  </data>
+  <data name="Settings_ResetDefaultsHint" xml:space="preserve">
+    <value>Restore every value on this page.</value>
+  </data>
+  <data name="Settings_RestartLater" xml:space="preserve">
+    <value>Later</value>
+  </data>
+  <data name="Settings_RestartNow" xml:space="preserve">
+    <value>Restart now</value>
+  </data>
+  <data name="Settings_RestartText" xml:space="preserve">
+    <value>The language will change after a restart. Restart now?</value>
+  </data>
+  <data name="Settings_RestartTitle" xml:space="preserve">
+    <value>Restart required</value>
+  </data>
+  <data name="Settings_Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Settings_SaveError" xml:space="preserve">
+    <value>Could not save settings: {0}</value>
+  </data>
+  <data name="Settings_Saved" xml:space="preserve">
+    <value>Settings saved.</value>
+  </data>
+  <data name="Settings_StartWithWindows" xml:space="preserve">
+    <value>Start with Windows</value>
+  </data>
+  <data name="Settings_Subtitle" xml:space="preserve">
+    <value>Recording, playback and interface preferences</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="Settings_ThemeDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="Settings_ThemeHint" xml:space="preserve">
+    <value>Applied immediately after saving.</value>
+  </data>
+  <data name="Settings_ThemeLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="Settings_ThemeSystem" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Step_Click" xml:space="preserve">
+    <value>{0} click ({1}, {2})</value>
+  </data>
+  <data name="Step_Delay" xml:space="preserve">
+    <value>Delay</value>
+  </data>
+  <data name="Step_HWheel" xml:space="preserve">
+    <value>H-wheel {0}</value>
+  </data>
+  <data name="Step_KeyDown" xml:space="preserve">
+    <value>{0} down</value>
+  </data>
+  <data name="Step_KeyPress" xml:space="preserve">
+    <value>Press {0}</value>
+  </data>
+  <data name="Step_KeyUp" xml:space="preserve">
+    <value>{0} up</value>
+  </data>
+  <data name="Step_MouseDown" xml:space="preserve">
+    <value>{0} down ({1}, {2})</value>
+  </data>
+  <data name="Step_MouseLeft" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="Step_MouseMiddle" xml:space="preserve">
+    <value>Middle</value>
+  </data>
+  <data name="Step_MouseMove" xml:space="preserve">
+    <value>Mouse ({0}, {1})</value>
+  </data>
+  <data name="Step_MouseRight" xml:space="preserve">
+    <value>Right</value>
+  </data>
+  <data name="Step_MouseUp" xml:space="preserve">
+    <value>{0} up ({1}, {2})</value>
+  </data>
+  <data name="Step_MouseX1" xml:space="preserve">
+    <value>X1</value>
+  </data>
+  <data name="Step_MouseX2" xml:space="preserve">
+    <value>X2</value>
+  </data>
+  <data name="Step_Text" xml:space="preserve">
+    <value>Text: {0}</value>
+  </data>
+  <data name="Step_TypeClick" xml:space="preserve">
+    <value>Click</value>
+  </data>
+  <data name="Step_TypeDelay" xml:space="preserve">
+    <value>Delay</value>
+  </data>
+  <data name="Step_TypeKey" xml:space="preserve">
+    <value>Key</value>
+  </data>
+  <data name="Step_TypeMouse" xml:space="preserve">
+    <value>Mouse</value>
+  </data>
+  <data name="Step_TypeText" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="Step_Wheel" xml:space="preserve">
+    <value>Wheel {0}</value>
+  </data>
+  <data name="Tray_About" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="Tray_BalloonTitle" xml:space="preserve">
+    <value>KeyMacro</value>
+  </data>
+  <data name="Tray_CloseToTrayText" xml:space="preserve">
+    <value>The app was minimized to the tray. Use the tray icon or the record hotkey.</value>
+  </data>
+  <data name="Tray_CloseToTrayTitle" xml:space="preserve">
+    <value>KeyMacro is still running</value>
+  </data>
+  <data name="Tray_DataRecovered" xml:space="preserve">
+    <value>The data file was damaged. A backup was loaded.</value>
+  </data>
+  <data name="Tray_DataReset" xml:space="preserve">
+    <value>The data file was damaged. Default data was created.</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="Tray_HotkeyConflicts" xml:space="preserve">
+    <value>Could not register hotkeys: {0}</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="Tray_Record" xml:space="preserve">
+    <value>Record</value>
+  </data>
+  <data name="Tray_RecordingStarted" xml:space="preserve">
+    <value>Recording started. Press the hotkey again to stop.</value>
+  </data>
+  <data name="Tray_Settings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Tray_Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="Tray_StopRecord" xml:space="preserve">
+    <value>Stop recording</value>
+  </data>
+  <data name="Tray_Tooltip" xml:space="preserve">
+    <value>KeyMacro — {0} macros</value>
+  </data>
+  <data name="Validation_EmptyName" xml:space="preserve">
+    <value>The macro needs a name.</value>
+  </data>
+  <data name="Validation_InvalidDelay" xml:space="preserve">
+    <value>Delay must be from 0 to {0} ms.</value>
+  </data>
+  <data name="Validation_InvalidKey" xml:space="preserve">
+    <value>Invalid key in the steps.</value>
+  </data>
+  <data name="Validation_NameTooLong" xml:space="preserve">
+    <value>The name is longer than {0} characters.</value>
+  </data>
+  <data name="Validation_NoActionSteps" xml:space="preserve">
+    <value>The macro has only delays.</value>
+  </data>
+  <data name="Validation_NoSteps" xml:space="preserve">
+    <value>The macro has no steps.</value>
+  </data>
+  <data name="Validation_RepeatCountOutOfRange" xml:space="preserve">
+    <value>Repeat count must be from 1 to {0}.</value>
+  </data>
+  <data name="Validation_SpeedOutOfRange" xml:space="preserve">
+    <value>Speed must be between 0.25 and 4.</value>
+  </data>
+  <data name="Validation_StartDelayOutOfRange" xml:space="preserve">
+    <value>Start delay must be from 0 to {0} ms.</value>
+  </data>
+  <data name="Validation_TextTooLong" xml:space="preserve">
+    <value>Text is longer than {0} characters.</value>
+  </data>
+  <data name="Validation_TooManySteps" xml:space="preserve">
+    <value>Too many steps (maximum {0}).</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="Window_Maximize" xml:space="preserve">
+    <value>Maximize</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>Minimize</value>
+  </data>
+  <data name="Window_Restore" xml:space="preserve">
+    <value>Restore</value>
+  </data>
+</root>

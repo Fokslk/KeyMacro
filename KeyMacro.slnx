@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KeyMacro.App/KeyMacro.App.csproj" />
+    <Project Path="src/KeyMacro.Core/KeyMacro.Core.csproj" />
+    <Project Path="src/KeyMacro.Infrastructure/KeyMacro.Infrastructure.csproj" />
+    <Project Path="src/KeyMacro.Windows/KeyMacro.Windows.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/KeyMacro.Core.Tests/KeyMacro.Core.Tests.csproj" />
+  </Folder>
+</Solution>

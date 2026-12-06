@@ -1,0 +1,59 @@
+<UserControl x:Class="KeyMacro.App.Controls.HotkeyRecorder"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:loc="clr-namespace:KeyMacro.App.Localization"
+             Focusable="True"
+             IsTabStop="True"
+             FocusVisualStyle="{x:Null}"
+             MinHeight="32"
+             Cursor="Hand">
+    <UserControl.Style>
+        <Style TargetType="UserControl">
+            <Style.Triggers>
+                <Trigger Property="IsEnabled" Value="False">
+                    <Setter Property="Opacity" Value="0.45" />
+                    <Setter Property="Cursor" Value="Arrow" />
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </UserControl.Style>
+    <Grid>
+        <Border x:Name="FocusRing"
+                Margin="-3"
+                CornerRadius="{StaticResource RadiusMd}"
+                BorderThickness="2"
+                BorderBrush="Transparent"
+                SnapsToDevicePixels="True" />
+        <Border x:Name="Chrome"
+                Background="{DynamicResource InputBackgroundBrush}"
+                BorderBrush="{DynamicResource InputBorderBrush}"
+                BorderThickness="1"
+                CornerRadius="{StaticResource RadiusSm}"
+                Padding="10,0"
+                SnapsToDevicePixels="True"
+                MouseLeftButtonDown="OnChromeMouseDown">
+            <Grid>
+                <TextBlock x:Name="GestureText"
+                           VerticalAlignment="Center"
+                           FontFamily="{StaticResource MonoFont}"
+                           FontSize="12"
+                           Foreground="{DynamicResource TextPrimaryBrush}" />
+                <TextBlock x:Name="PlaceholderText"
+                           VerticalAlignment="Center"
+                           FontSize="12"
+                           Foreground="{DynamicResource TextMutedBrush}"
+                           Text="{loc:Loc Hotkey_Press}"
+                           IsHitTestVisible="False" />
+            </Grid>
+            <Border.Style>
+                <Style TargetType="Border">
+                    <Style.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="BorderBrush" Value="{DynamicResource InputHoverBorderBrush}" />
+                        </Trigger>
+                    </Style.Triggers>
+                </Style>
+            </Border.Style>
+        </Border>
+    </Grid>
+</UserControl>

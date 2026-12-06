@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+publish/
+dist/
+/KeyMacro.exe
+
+# Agent/work planning notes
+.planning/
+
+# IDE
+.vs/
+.idea/
+*.user
+*.suo
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Local app data
+*.log

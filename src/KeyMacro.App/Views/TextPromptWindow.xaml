@@ -1,0 +1,113 @@
+<Window x:Class="KeyMacro.App.Views.TextPromptWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:loc="clr-namespace:KeyMacro.App.Localization"
+        xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+        Width="480"
+        Height="380"
+        MinWidth="420"
+        MinHeight="340"
+        ResizeMode="CanResize"
+        WindowStyle="None"
+        ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner"
+        Background="{DynamicResource WindowBackgroundBrush}"
+        TextElement.Foreground="{DynamicResource TextPrimaryBrush}">
+
+    <shell:WindowChrome.WindowChrome>
+        <shell:WindowChrome CaptionHeight="40"
+                            ResizeBorderThickness="6"
+                            CornerRadius="0"
+                            GlassFrameThickness="0"
+                            UseAeroCaptionButtons="False" />
+    </shell:WindowChrome.WindowChrome>
+
+    <Border Background="{DynamicResource WindowBackgroundBrush}"
+            BorderBrush="{DynamicResource BorderStrongBrush}"
+            BorderThickness="1">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="40" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Border Grid.Row="0"
+                    Background="{DynamicResource TitleBarBrush}"
+                    BorderBrush="{DynamicResource TitleBarBorderBrush}"
+                    BorderThickness="0,0,0,1">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <TextBlock x:Name="HeaderText"
+                               FontFamily="{StaticResource DisplayFont}"
+                               FontSize="13"
+                               FontWeight="SemiBold"
+                               VerticalAlignment="Center"
+                               Margin="16,0,0,0"
+                               TextTrimming="CharacterEllipsis" />
+                    <Button Grid.Column="1"
+                            Style="{StaticResource WindowCloseButton}"
+                            Height="40"
+                            Click="OnCloseClick"
+                            ToolTip="{loc:Loc Window_Close}"
+                            AutomationProperties.Name="{loc:Loc Window_Close}"
+                            shell:WindowChrome.IsHitTestVisibleInChrome="True">
+                        <TextBlock Text="&#xE8BB;"
+                                   FontFamily="{StaticResource IconFont}"
+                                   FontSize="10" />
+                    </Button>
+                </Grid>
+            </Border>
+
+            <Grid Grid.Row="1" Margin="24,20,24,20">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <TextBlock x:Name="LabelText"
+                           Style="{StaticResource HintText}"
+                           FontSize="12.5"
+                           Margin="1,0,0,14" />
+
+                <TextBox x:Name="InputBox"
+                         Grid.Row="1"
+                         AcceptsReturn="True"
+                         TextWrapping="Wrap"
+                         VerticalScrollBarVisibility="Auto"
+                         VerticalContentAlignment="Top"
+                         MinHeight="120" />
+
+                <TextBlock x:Name="ErrorText"
+                           Grid.Row="2"
+                           Style="{StaticResource HintText}"
+                           Foreground="{DynamicResource DangerBrush}"
+                           Margin="1,8,0,0"
+                           Visibility="Collapsed" />
+            </Grid>
+
+            <Border Grid.Row="2"
+                    Background="{DynamicResource StatusBarBrush}"
+                    BorderBrush="{DynamicResource BorderBrush}"
+                    BorderThickness="0,1,0,0"
+                    Padding="24,12">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <Button Content="{loc:Loc Common_Cancel}"
+                            Style="{StaticResource SecondaryButton}"
+                            IsCancel="True"
+                            MinWidth="100"
+                            Margin="0,0,8,0" />
+                    <Button Content="{loc:Loc Common_Ok}"
+                            Style="{StaticResource PrimaryButton}"
+                            IsDefault="True"
+                            MinWidth="110"
+                            Click="OnOkClick" />
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Border>
+</Window>

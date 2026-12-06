@@ -1,0 +1,987 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About_Build" xml:space="preserve">
+    <value>Сборка</value>
+  </data>
+  <data name="About_Close" xml:space="preserve">
+    <value>Закрыть</value>
+  </data>
+  <data name="About_Copyright" xml:space="preserve">
+    <value>© 2026 KeyMacro</value>
+  </data>
+  <data name="About_DataLocation" xml:space="preserve">
+    <value>Папка данных</value>
+  </data>
+  <data name="About_Description" xml:space="preserve">
+    <value>Локальный рекордер макросов для Windows.</value>
+  </data>
+  <data name="About_License" xml:space="preserve">
+    <value>Лицензия MIT</value>
+  </data>
+  <data name="About_Privacy" xml:space="preserve">
+    <value>Приложение не использует сеть, телеметрию и аккаунты. Все данные хранятся локально.</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>О программе KeyMacro</value>
+  </data>
+  <data name="About_Version" xml:space="preserve">
+    <value>Версия</value>
+  </data>
+  <data name="App_StartFailed" xml:space="preserve">
+    <value>Не удалось запустить KeyMacro: {0}</value>
+  </data>
+  <data name="App_Title" xml:space="preserve">
+    <value>KeyMacro</value>
+  </data>
+  <data name="App_UnexpectedError" xml:space="preserve">
+    <value>Произошла непредвиденная ошибка: {0}</value>
+  </data>
+  <data name="Common_Add" xml:space="preserve">
+    <value>Добавить</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Отмена</value>
+  </data>
+  <data name="Common_Close" xml:space="preserve">
+    <value>Закрыть</value>
+  </data>
+  <data name="Common_Delete" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="Common_Down" xml:space="preserve">
+    <value>Вниз</value>
+  </data>
+  <data name="Common_Error" xml:space="preserve">
+    <value>Ошибка</value>
+  </data>
+  <data name="Common_Information" xml:space="preserve">
+    <value>Информация</value>
+  </data>
+  <data name="Common_JsonFilter" xml:space="preserve">
+    <value>JSON-файлы (*.json)|*.json|Все файлы (*.*)|*.*</value>
+  </data>
+  <data name="Common_No" xml:space="preserve">
+    <value>Нет</value>
+  </data>
+  <data name="Common_NotSet" xml:space="preserve">
+    <value>Не задан</value>
+  </data>
+  <data name="Common_Ok" xml:space="preserve">
+    <value>ОК</value>
+  </data>
+  <data name="Common_Remove" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="Common_Save" xml:space="preserve">
+    <value>Сохранить</value>
+  </data>
+  <data name="Common_Up" xml:space="preserve">
+    <value>Вверх</value>
+  </data>
+  <data name="Common_Warning" xml:space="preserve">
+    <value>Предупреждение</value>
+  </data>
+  <data name="Common_Yes" xml:space="preserve">
+    <value>Да</value>
+  </data>
+  <data name="Data_SaveError" xml:space="preserve">
+    <value>Не удалось сохранить макросы: {0}</value>
+  </data>
+  <data name="Hotkey_None" xml:space="preserve">
+    <value>Не задан</value>
+  </data>
+  <data name="Hotkey_Press" xml:space="preserve">
+    <value>Нажмите комбинацию</value>
+  </data>
+  <data name="Hotkey_TabInvalid" xml:space="preserve">
+    <value>Tab нельзя использовать в хоткее. Нажмите другую клавишу.</value>
+  </data>
+  <data name="Key_Add" xml:space="preserve">
+    <value>Num +</value>
+  </data>
+  <data name="Key_Alt" xml:space="preserve">
+    <value>Alt</value>
+  </data>
+  <data name="Key_Apps" xml:space="preserve">
+    <value>Меню</value>
+  </data>
+  <data name="Key_Backspace" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="Key_CapsLock" xml:space="preserve">
+    <value>Caps Lock</value>
+  </data>
+  <data name="Key_Control" xml:space="preserve">
+    <value>Ctrl</value>
+  </data>
+  <data name="Key_Ctrl" xml:space="preserve">
+    <value>Ctrl</value>
+  </data>
+  <data name="Key_Decimal" xml:space="preserve">
+    <value>Num .</value>
+  </data>
+  <data name="Key_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Key_Divide" xml:space="preserve">
+    <value>Num /</value>
+  </data>
+  <data name="Key_Down" xml:space="preserve">
+    <value>Вниз</value>
+  </data>
+  <data name="Key_End" xml:space="preserve">
+    <value>End</value>
+  </data>
+  <data name="Key_Enter" xml:space="preserve">
+    <value>Enter</value>
+  </data>
+  <data name="Key_Escape" xml:space="preserve">
+    <value>Esc</value>
+  </data>
+  <data name="Key_Home" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="Key_Insert" xml:space="preserve">
+    <value>Insert</value>
+  </data>
+  <data name="Key_LAlt" xml:space="preserve">
+    <value>Левый Alt</value>
+  </data>
+  <data name="Key_LControl" xml:space="preserve">
+    <value>Левый Ctrl</value>
+  </data>
+  <data name="Key_LShift" xml:space="preserve">
+    <value>Левый Shift</value>
+  </data>
+  <data name="Key_LWin" xml:space="preserve">
+    <value>Win</value>
+  </data>
+  <data name="Key_Left" xml:space="preserve">
+    <value>Влево</value>
+  </data>
+  <data name="Key_Multiply" xml:space="preserve">
+    <value>Num *</value>
+  </data>
+  <data name="Key_Num0" xml:space="preserve">
+    <value>Num 0</value>
+  </data>
+  <data name="Key_Num1" xml:space="preserve">
+    <value>Num 1</value>
+  </data>
+  <data name="Key_Num2" xml:space="preserve">
+    <value>Num 2</value>
+  </data>
+  <data name="Key_Num3" xml:space="preserve">
+    <value>Num 3</value>
+  </data>
+  <data name="Key_Num4" xml:space="preserve">
+    <value>Num 4</value>
+  </data>
+  <data name="Key_Num5" xml:space="preserve">
+    <value>Num 5</value>
+  </data>
+  <data name="Key_Num6" xml:space="preserve">
+    <value>Num 6</value>
+  </data>
+  <data name="Key_Num7" xml:space="preserve">
+    <value>Num 7</value>
+  </data>
+  <data name="Key_Num8" xml:space="preserve">
+    <value>Num 8</value>
+  </data>
+  <data name="Key_Num9" xml:space="preserve">
+    <value>Num 9</value>
+  </data>
+  <data name="Key_NumLock" xml:space="preserve">
+    <value>Num Lock</value>
+  </data>
+  <data name="Key_PageDown" xml:space="preserve">
+    <value>Page Down</value>
+  </data>
+  <data name="Key_PageUp" xml:space="preserve">
+    <value>Page Up</value>
+  </data>
+  <data name="Key_Pause" xml:space="preserve">
+    <value>Pause</value>
+  </data>
+  <data name="Key_Plus" xml:space="preserve">
+    <value>Плюс</value>
+  </data>
+  <data name="Key_PrintScreen" xml:space="preserve">
+    <value>Print Screen</value>
+  </data>
+  <data name="Key_RAlt" xml:space="preserve">
+    <value>Правый Alt</value>
+  </data>
+  <data name="Key_RControl" xml:space="preserve">
+    <value>Правый Ctrl</value>
+  </data>
+  <data name="Key_RShift" xml:space="preserve">
+    <value>Правый Shift</value>
+  </data>
+  <data name="Key_RWin" xml:space="preserve">
+    <value>Win</value>
+  </data>
+  <data name="Key_Right" xml:space="preserve">
+    <value>Вправо</value>
+  </data>
+  <data name="Key_ScrollLock" xml:space="preserve">
+    <value>Scroll Lock</value>
+  </data>
+  <data name="Key_Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Key_Sleep" xml:space="preserve">
+    <value>Сон</value>
+  </data>
+  <data name="Key_Space" xml:space="preserve">
+    <value>Пробел</value>
+  </data>
+  <data name="Key_Subtract" xml:space="preserve">
+    <value>Num -</value>
+  </data>
+  <data name="Key_Tab" xml:space="preserve">
+    <value>Tab</value>
+  </data>
+  <data name="Key_Up" xml:space="preserve">
+    <value>Вверх</value>
+  </data>
+  <data name="Key_Win" xml:space="preserve">
+    <value>Win</value>
+  </data>
+  <data name="Main_AddClick" xml:space="preserve">
+    <value>Клик</value>
+  </data>
+  <data name="Main_AddDelay" xml:space="preserve">
+    <value>Пауза</value>
+  </data>
+  <data name="Main_AddKey" xml:space="preserve">
+    <value>Клавиша</value>
+  </data>
+  <data name="Main_AddText" xml:space="preserve">
+    <value>Текст</value>
+  </data>
+  <data name="Main_AllSaved" xml:space="preserve">
+    <value>Все изменения сохранены</value>
+  </data>
+  <data name="Main_ClearSearch" xml:space="preserve">
+    <value>Сбросить поиск</value>
+  </data>
+  <data name="Main_ConfirmDeleteText" xml:space="preserve">
+    <value>Удалить «{0}»? Действие нельзя отменить.</value>
+  </data>
+  <data name="Main_ConfirmDeleteTitle" xml:space="preserve">
+    <value>Удалить макрос?</value>
+  </data>
+  <data name="Main_CopyName" xml:space="preserve">
+    <value>{0} — копия</value>
+  </data>
+  <data name="Main_Delete" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="Main_Disabled" xml:space="preserve">
+    <value>Выключен</value>
+  </data>
+  <data name="Main_Duplicate" xml:space="preserve">
+    <value>Дублировать</value>
+  </data>
+  <data name="Main_EditClickHint" xml:space="preserve">
+    <value>Клик мыши можно переместить или удалить, но не изменить. Запишите заново или добавьте новый клик.</value>
+  </data>
+  <data name="Main_EditStep" xml:space="preserve">
+    <value>Изменить</value>
+  </data>
+  <data name="Main_EditStepHint" xml:space="preserve">
+    <value>Дважды щёлкните шаг, чтобы изменить его.</value>
+  </data>
+  <data name="Main_Enabled" xml:space="preserve">
+    <value>Включён</value>
+  </data>
+  <data name="Main_Export" xml:space="preserve">
+    <value>Экспорт</value>
+  </data>
+  <data name="Main_ExportDone" xml:space="preserve">
+    <value>Сохранено в {0}</value>
+  </data>
+  <data name="Main_ExportMacroTitle" xml:space="preserve">
+    <value>Экспорт макроса</value>
+  </data>
+  <data name="Main_ExportTitle" xml:space="preserve">
+    <value>Экспорт библиотеки</value>
+  </data>
+  <data name="Main_HookFailed" xml:space="preserve">
+    <value>Хуки ввода недоступны: {0}. Запись не будет работать.</value>
+  </data>
+  <data name="Main_Hotkey" xml:space="preserve">
+    <value>Хоткей</value>
+  </data>
+  <data name="Main_HotkeyConflict" xml:space="preserve">
+    <value>Комбинация {0} уже занята другой программой.</value>
+  </data>
+  <data name="Main_HotkeyHint" xml:space="preserve">
+    <value>Нажмите комбинацию</value>
+  </data>
+  <data name="Main_HotkeyInvalid" xml:space="preserve">
+    <value>Не удалось назначить хоткей.</value>
+  </data>
+  <data name="Main_HotkeyServiceFailed" xml:space="preserve">
+    <value>Глобальные хоткеи недоступны: {0}.</value>
+  </data>
+  <data name="Main_Import" xml:space="preserve">
+    <value>Импорт</value>
+  </data>
+  <data name="Main_ImportConfirm" xml:space="preserve">
+    <value>Добавить {0} в библиотеку?</value>
+  </data>
+  <data name="Main_ImportCount_Few" xml:space="preserve">
+    <value>{0} макроса</value>
+  </data>
+  <data name="Main_ImportCount_Many" xml:space="preserve">
+    <value>{0} макросов</value>
+  </data>
+  <data name="Main_ImportCount_One" xml:space="preserve">
+    <value>{0} макрос</value>
+  </data>
+  <data name="Main_ImportDone" xml:space="preserve">
+    <value>Импортировано: {0}.</value>
+  </data>
+  <data name="Main_ImportEmpty" xml:space="preserve">
+    <value>В файле нет макросов.</value>
+  </data>
+  <data name="Main_ImportInvalid" xml:space="preserve">
+    <value>Файл не является корректным JSON KeyMacro.</value>
+  </data>
+  <data name="Main_ImportSkipped" xml:space="preserve">
+    <value>Пропущено записей: {0}.</value>
+  </data>
+  <data name="Main_ImportTitle" xml:space="preserve">
+    <value>Импорт макросов</value>
+  </data>
+  <data name="Main_Library" xml:space="preserve">
+    <value>Библиотека</value>
+  </data>
+  <data name="Main_LibraryHint" xml:space="preserve">
+    <value>Хранятся на этом компьютере</value>
+  </data>
+  <data name="Main_Macro" xml:space="preserve">
+    <value>Макрос</value>
+  </data>
+  <data name="Main_MacroHotkeyConflict" xml:space="preserve">
+    <value>«{0}»: комбинация {1} уже занята.</value>
+  </data>
+  <data name="Main_Macros" xml:space="preserve">
+    <value>Макросы</value>
+  </data>
+  <data name="Main_MacrosCount_Few" xml:space="preserve">
+    <value>{0} макроса</value>
+  </data>
+  <data name="Main_MacrosCount_Many" xml:space="preserve">
+    <value>{0} макросов</value>
+  </data>
+  <data name="Main_MacrosCount_One" xml:space="preserve">
+    <value>{0} макрос</value>
+  </data>
+  <data name="Main_MoveDown" xml:space="preserve">
+    <value>Ниже</value>
+  </data>
+  <data name="Main_MoveUp" xml:space="preserve">
+    <value>Выше</value>
+  </data>
+  <data name="Main_Name" xml:space="preserve">
+    <value>Название</value>
+  </data>
+  <data name="Main_New" xml:space="preserve">
+    <value>Новый макрос</value>
+  </data>
+  <data name="Main_NewMacroName" xml:space="preserve">
+    <value>Новый макрос</value>
+  </data>
+  <data name="Main_NoMacros" xml:space="preserve">
+    <value>Макросов пока нет</value>
+  </data>
+  <data name="Main_NoMacrosHint" xml:space="preserve">
+    <value>Нажмите «Записать», чтобы создать первый макрос.</value>
+  </data>
+  <data name="Main_NoSearchResults" xml:space="preserve">
+    <value>Ничего не найдено</value>
+  </data>
+  <data name="Main_NoSelection" xml:space="preserve">
+    <value>Выберите макрос слева</value>
+  </data>
+  <data name="Main_NoSelectionHint" xml:space="preserve">
+    <value>Создайте макрос или выберите его в списке.</value>
+  </data>
+  <data name="Main_NoSteps" xml:space="preserve">
+    <value>Шагов пока нет</value>
+  </data>
+  <data name="Main_NoStepsHint" xml:space="preserve">
+    <value>Запишите макрос или добавьте шаги кнопками выше.</value>
+  </data>
+  <data name="Main_NothingToPlay" xml:space="preserve">
+    <value>В макросе нет действий.</value>
+  </data>
+  <data name="Main_Parameters" xml:space="preserve">
+    <value>Параметры</value>
+  </data>
+  <data name="Main_Play" xml:space="preserve">
+    <value>Играть</value>
+  </data>
+  <data name="Main_PlaybackAccessDenied" xml:space="preserve">
+    <value>Windows заблокировала ввод. Скорее всего, активное окно запущено от администратора.</value>
+  </data>
+  <data name="Main_PlaybackError" xml:space="preserve">
+    <value>Ошибка воспроизведения: {0}</value>
+  </data>
+  <data name="Main_PlaybackInfinite" xml:space="preserve">
+    <value>Повтор {0}</value>
+  </data>
+  <data name="Main_PlaybackPass" xml:space="preserve">
+    <value>Повтор {0} из {1}</value>
+  </data>
+  <data name="Main_PlaybackValidation" xml:space="preserve">
+    <value>Макрос не может быть воспроизведён.</value>
+  </data>
+  <data name="Main_Record" xml:space="preserve">
+    <value>Записать</value>
+  </data>
+  <data name="Main_RecordEmpty" xml:space="preserve">
+    <value>Ничего не записано. Макрос не создан.</value>
+  </data>
+  <data name="Main_RecordName" xml:space="preserve">
+    <value>Запись {0}</value>
+  </data>
+  <data name="Main_RecordSaved" xml:space="preserve">
+    <value>Создан макрос «{0}».</value>
+  </data>
+  <data name="Main_RecordingError" xml:space="preserve">
+    <value>Не удалось начать запись: {0}</value>
+  </data>
+  <data name="Main_RecordingEvents_Few" xml:space="preserve">
+    <value>{0} действия</value>
+  </data>
+  <data name="Main_RecordingEvents_Many" xml:space="preserve">
+    <value>{0} действий</value>
+  </data>
+  <data name="Main_RecordingEvents_One" xml:space="preserve">
+    <value>{0} действие</value>
+  </data>
+  <data name="Main_RemoveStep" xml:space="preserve">
+    <value>Удалить шаг</value>
+  </data>
+  <data name="Main_Repeat" xml:space="preserve">
+    <value>Повтор</value>
+  </data>
+  <data name="Main_RepeatCount" xml:space="preserve">
+    <value>N раз</value>
+  </data>
+  <data name="Main_RepeatCountLabel" xml:space="preserve">
+    <value>Количество</value>
+  </data>
+  <data name="Main_RepeatInfinite" xml:space="preserve">
+    <value>Бесконечно</value>
+  </data>
+  <data name="Main_RepeatInfiniteShort" xml:space="preserve">
+    <value>∞</value>
+  </data>
+  <data name="Main_RepeatOnce" xml:space="preserve">
+    <value>Один раз</value>
+  </data>
+  <data name="Main_Save" xml:space="preserve">
+    <value>Сохранить</value>
+  </data>
+  <data name="Main_SaveFailed" xml:space="preserve">
+    <value>Не удалось сохранить изменения</value>
+  </data>
+  <data name="Main_Search" xml:space="preserve">
+    <value>Поиск</value>
+  </data>
+  <data name="Main_SearchHint" xml:space="preserve">
+    <value>Поиск по названию</value>
+  </data>
+  <data name="Main_SelectFirst" xml:space="preserve">
+    <value>Сначала выберите макрос.</value>
+  </data>
+  <data name="Main_Speed" xml:space="preserve">
+    <value>Скорость</value>
+  </data>
+  <data name="Main_StartDelay" xml:space="preserve">
+    <value>Задержка старта, мс</value>
+  </data>
+  <data name="Main_StatusHint" xml:space="preserve">
+    <value>F12 останавливает запись и воспроизведение · Ctrl+N новый макрос · Ctrl+S сохраняет</value>
+  </data>
+  <data name="Main_StatusHintFormat" xml:space="preserve">
+    <value>{0} останавливает запись и воспроизведение · Ctrl+S сохраняет</value>
+  </data>
+  <data name="Main_StatusHintNoPanic" xml:space="preserve">
+    <value>Остановка записи и воспроизведения из окна · Ctrl+S сохраняет</value>
+  </data>
+  <data name="Main_StatusPlaybackDone" xml:space="preserve">
+    <value>Воспроизведение завершено</value>
+  </data>
+  <data name="Main_StatusPlaybackStopped" xml:space="preserve">
+    <value>Воспроизведение остановлено</value>
+  </data>
+  <data name="Main_StatusPlaying" xml:space="preserve">
+    <value>Воспроизведение…</value>
+  </data>
+  <data name="Main_StatusReady" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="Main_StatusRecording" xml:space="preserve">
+    <value>Запись…</value>
+  </data>
+  <data name="Main_StatusSaved" xml:space="preserve">
+    <value>Сохранено</value>
+  </data>
+  <data name="Main_Steps" xml:space="preserve">
+    <value>Шаги</value>
+  </data>
+  <data name="Main_StepsCount_Few" xml:space="preserve">
+    <value>{0} шага</value>
+  </data>
+  <data name="Main_StepsCount_Many" xml:space="preserve">
+    <value>{0} шагов</value>
+  </data>
+  <data name="Main_StepsCount_One" xml:space="preserve">
+    <value>{0} шаг</value>
+  </data>
+  <data name="Main_StepsHeaderAction" xml:space="preserve">
+    <value>Действие</value>
+  </data>
+  <data name="Main_StepsHeaderDelay" xml:space="preserve">
+    <value>Пауза, мс</value>
+  </data>
+  <data name="Main_StepsHeaderIndex" xml:space="preserve">
+    <value>№</value>
+  </data>
+  <data name="Main_StepsHeaderType" xml:space="preserve">
+    <value>Тип</value>
+  </data>
+  <data name="Main_Stop" xml:space="preserve">
+    <value>Стоп</value>
+  </data>
+  <data name="Main_Subtitle" xml:space="preserve">
+    <value>Запись и воспроизведение макросов клавиатуры и мыши</value>
+  </data>
+  <data name="Main_Summary" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="Main_Title" xml:space="preserve">
+    <value>KeyMacro</value>
+  </data>
+  <data name="Main_Unsaved" xml:space="preserve">
+    <value>Есть изменения</value>
+  </data>
+  <data name="Main_UntitledMacro" xml:space="preserve">
+    <value>Без названия</value>
+  </data>
+  <data name="Overlay_Actions_Few" xml:space="preserve">
+    <value>{0} действия</value>
+  </data>
+  <data name="Overlay_Actions_Many" xml:space="preserve">
+    <value>{0} действий</value>
+  </data>
+  <data name="Overlay_Actions_One" xml:space="preserve">
+    <value>{0} действие</value>
+  </data>
+  <data name="Overlay_Countdown" xml:space="preserve">
+    <value>Старт через {0}</value>
+  </data>
+  <data name="Overlay_Playing" xml:space="preserve">
+    <value>Воспроизведение</value>
+  </data>
+  <data name="Overlay_Ready" xml:space="preserve">
+    <value>Приготовьтесь…</value>
+  </data>
+  <data name="Overlay_Recording" xml:space="preserve">
+    <value>Запись</value>
+  </data>
+  <data name="Overlay_RecordingStats" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="Overlay_Stop" xml:space="preserve">
+    <value>Стоп</value>
+  </data>
+  <data name="Prompt_Apply" xml:space="preserve">
+    <value>Добавить</value>
+  </data>
+  <data name="Prompt_Cancel" xml:space="preserve">
+    <value>Отмена</value>
+  </data>
+  <data name="Prompt_DelayLabel" xml:space="preserve">
+    <value>Миллисекунды:</value>
+  </data>
+  <data name="Prompt_DelayTitle" xml:space="preserve">
+    <value>Пауза</value>
+  </data>
+  <data name="Prompt_EmptyText" xml:space="preserve">
+    <value>Текст не может быть пустым.</value>
+  </data>
+  <data name="Prompt_InvalidNumber" xml:space="preserve">
+    <value>Введите целое число.</value>
+  </data>
+  <data name="Prompt_KeyClear" xml:space="preserve">
+    <value>Очистить</value>
+  </data>
+  <data name="Prompt_KeyLabel" xml:space="preserve">
+    <value>Нажмите клавишу или комбинацию:</value>
+  </data>
+  <data name="Prompt_KeyTitle" xml:space="preserve">
+    <value>Клавиша</value>
+  </data>
+  <data name="Prompt_Range" xml:space="preserve">
+    <value>От {0} до {1}</value>
+  </data>
+  <data name="Prompt_TextLabel" xml:space="preserve">
+    <value>Введите текст:</value>
+  </data>
+  <data name="Prompt_TextTitle" xml:space="preserve">
+    <value>Текст</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>О программе</value>
+  </data>
+  <data name="Settings_AutostartError" xml:space="preserve">
+    <value>Не удалось изменить автозапуск: {0}</value>
+  </data>
+  <data name="Settings_AutostartHint" xml:space="preserve">
+    <value>Создаёт задачу входа в систему для этой учётной записи.</value>
+  </data>
+  <data name="Settings_Cancel" xml:space="preserve">
+    <value>Отмена</value>
+  </data>
+  <data name="Settings_Countdown" xml:space="preserve">
+    <value>Обратный отсчёт, с</value>
+  </data>
+  <data name="Settings_CountdownHint" xml:space="preserve">
+    <value>Секунды до начала записи.</value>
+  </data>
+  <data name="Settings_Data" xml:space="preserve">
+    <value>Данные</value>
+  </data>
+  <data name="Settings_DataHint" xml:space="preserve">
+    <value>Файлы хранятся в профиле Windows.</value>
+  </data>
+  <data name="Settings_DataLocation" xml:space="preserve">
+    <value>Папка данных</value>
+  </data>
+  <data name="Settings_DefaultSpeed" xml:space="preserve">
+    <value>Скорость по умолчанию</value>
+  </data>
+  <data name="Settings_DefaultSpeedHint" xml:space="preserve">
+    <value>Начальная скорость новых макросов.</value>
+  </data>
+  <data name="Settings_DefaultStartDelay" xml:space="preserve">
+    <value>Задержка старта по умолчанию, мс</value>
+  </data>
+  <data name="Settings_DefaultStartDelayHint" xml:space="preserve">
+    <value>Время, чтобы переключиться в нужное окно.</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>Общие</value>
+  </data>
+  <data name="Settings_GeneralHint" xml:space="preserve">
+    <value>Запуск, оформление и язык.</value>
+  </data>
+  <data name="Settings_HotkeyConflict" xml:space="preserve">
+    <value>Комбинация {0} уже занята.</value>
+  </data>
+  <data name="Settings_HotkeyEmptyPanic" xml:space="preserve">
+    <value>Аварийная клавиша не задана. Остановить воспроизведение можно только из окна.</value>
+  </data>
+  <data name="Settings_HotkeyEmptyRecord" xml:space="preserve">
+    <value>Хоткей записи не задан. Запись можно начать только из окна.</value>
+  </data>
+  <data name="Settings_HotkeySame" xml:space="preserve">
+    <value>Хоткей записи и аварийная клавиша должны различаться.</value>
+  </data>
+  <data name="Settings_InvalidNumber" xml:space="preserve">
+    <value>Введите число от {0} до {1}.</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Язык</value>
+  </data>
+  <data name="Settings_LanguageEnglish" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="Settings_LanguageHint" xml:space="preserve">
+    <value>Применяется после перезапуска приложения.</value>
+  </data>
+  <data name="Settings_LanguageRussian" xml:space="preserve">
+    <value>Русский</value>
+  </data>
+  <data name="Settings_LanguageSystem" xml:space="preserve">
+    <value>Системный</value>
+  </data>
+  <data name="Settings_LogsLocation" xml:space="preserve">
+    <value>Папка журналов</value>
+  </data>
+  <data name="Settings_MaxDelay" xml:space="preserve">
+    <value>Максимальная пауза при записи, мс</value>
+  </data>
+  <data name="Settings_MaxDelayHint" xml:space="preserve">
+    <value>Длинные паузы ограничиваются этим значением.</value>
+  </data>
+  <data name="Settings_MinimizeHint" xml:space="preserve">
+    <value>Закрытие окна оставляет KeyMacro в трее.</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>Сворачивать в трей</value>
+  </data>
+  <data name="Settings_MouseThreshold" xml:space="preserve">
+    <value>Порог движения мыши, px</value>
+  </data>
+  <data name="Settings_MouseThresholdHint" xml:space="preserve">
+    <value>Меньшие перемещения указателя игнорируются.</value>
+  </data>
+  <data name="Settings_OpenDataFolder" xml:space="preserve">
+    <value>Открыть папку данных</value>
+  </data>
+  <data name="Settings_OpenLogs" xml:space="preserve">
+    <value>Открыть журналы</value>
+  </data>
+  <data name="Settings_PanicHint" xml:space="preserve">
+    <value>Останавливает запись и воспроизведение из любой программы.</value>
+  </data>
+  <data name="Settings_PanicHotkey" xml:space="preserve">
+    <value>Аварийная остановка</value>
+  </data>
+  <data name="Settings_Playback" xml:space="preserve">
+    <value>Воспроизведение</value>
+  </data>
+  <data name="Settings_PlaybackHint" xml:space="preserve">
+    <value>Значения по умолчанию и аварийная остановка.</value>
+  </data>
+  <data name="Settings_RecordHotkey" xml:space="preserve">
+    <value>Хоткей записи</value>
+  </data>
+  <data name="Settings_RecordHotkeyHint" xml:space="preserve">
+    <value>Работает из любой программы.</value>
+  </data>
+  <data name="Settings_RecordMouseMovement" xml:space="preserve">
+    <value>Записывать движение мыши</value>
+  </data>
+  <data name="Settings_Recording" xml:space="preserve">
+    <value>Запись</value>
+  </data>
+  <data name="Settings_RecordingHint" xml:space="preserve">
+    <value>Что записывается и как начинается запись.</value>
+  </data>
+  <data name="Settings_ResetDefaults" xml:space="preserve">
+    <value>Сбросить настройки</value>
+  </data>
+  <data name="Settings_ResetDefaultsHint" xml:space="preserve">
+    <value>Вернуть значения по умолчанию на этой странице.</value>
+  </data>
+  <data name="Settings_RestartLater" xml:space="preserve">
+    <value>Позже</value>
+  </data>
+  <data name="Settings_RestartNow" xml:space="preserve">
+    <value>Перезапустить</value>
+  </data>
+  <data name="Settings_RestartText" xml:space="preserve">
+    <value>Язык изменится после перезапуска. Перезапустить сейчас?</value>
+  </data>
+  <data name="Settings_RestartTitle" xml:space="preserve">
+    <value>Нужен перезапуск</value>
+  </data>
+  <data name="Settings_Save" xml:space="preserve">
+    <value>Сохранить</value>
+  </data>
+  <data name="Settings_SaveError" xml:space="preserve">
+    <value>Не удалось сохранить настройки: {0}</value>
+  </data>
+  <data name="Settings_Saved" xml:space="preserve">
+    <value>Настройки сохранены.</value>
+  </data>
+  <data name="Settings_StartWithWindows" xml:space="preserve">
+    <value>Запускать при входе в Windows</value>
+  </data>
+  <data name="Settings_Subtitle" xml:space="preserve">
+    <value>Параметры записи, воспроизведения и интерфейса</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Тема</value>
+  </data>
+  <data name="Settings_ThemeDark" xml:space="preserve">
+    <value>Тёмная</value>
+  </data>
+  <data name="Settings_ThemeHint" xml:space="preserve">
+    <value>Применяется сразу после сохранения.</value>
+  </data>
+  <data name="Settings_ThemeLight" xml:space="preserve">
+    <value>Светлая</value>
+  </data>
+  <data name="Settings_ThemeSystem" xml:space="preserve">
+    <value>Системная</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Настройки</value>
+  </data>
+  <data name="Step_Click" xml:space="preserve">
+    <value>Клик {0} ({1}, {2})</value>
+  </data>
+  <data name="Step_Delay" xml:space="preserve">
+    <value>Пауза</value>
+  </data>
+  <data name="Step_HWheel" xml:space="preserve">
+    <value>Гор. колесо {0}</value>
+  </data>
+  <data name="Step_KeyDown" xml:space="preserve">
+    <value>{0} вниз</value>
+  </data>
+  <data name="Step_KeyPress" xml:space="preserve">
+    <value>Нажать {0}</value>
+  </data>
+  <data name="Step_KeyUp" xml:space="preserve">
+    <value>{0} вверх</value>
+  </data>
+  <data name="Step_MouseDown" xml:space="preserve">
+    <value>{0} вниз ({1}, {2})</value>
+  </data>
+  <data name="Step_MouseLeft" xml:space="preserve">
+    <value>ЛКМ</value>
+  </data>
+  <data name="Step_MouseMiddle" xml:space="preserve">
+    <value>СКМ</value>
+  </data>
+  <data name="Step_MouseMove" xml:space="preserve">
+    <value>Мышь ({0}, {1})</value>
+  </data>
+  <data name="Step_MouseRight" xml:space="preserve">
+    <value>ПКМ</value>
+  </data>
+  <data name="Step_MouseUp" xml:space="preserve">
+    <value>{0} вверх ({1}, {2})</value>
+  </data>
+  <data name="Step_MouseX1" xml:space="preserve">
+    <value>X1</value>
+  </data>
+  <data name="Step_MouseX2" xml:space="preserve">
+    <value>X2</value>
+  </data>
+  <data name="Step_Text" xml:space="preserve">
+    <value>Текст: {0}</value>
+  </data>
+  <data name="Step_TypeClick" xml:space="preserve">
+    <value>Клик</value>
+  </data>
+  <data name="Step_TypeDelay" xml:space="preserve">
+    <value>Пауза</value>
+  </data>
+  <data name="Step_TypeKey" xml:space="preserve">
+    <value>Клавиша</value>
+  </data>
+  <data name="Step_TypeMouse" xml:space="preserve">
+    <value>Мышь</value>
+  </data>
+  <data name="Step_TypeText" xml:space="preserve">
+    <value>Текст</value>
+  </data>
+  <data name="Step_Wheel" xml:space="preserve">
+    <value>Колесо {0}</value>
+  </data>
+  <data name="Tray_About" xml:space="preserve">
+    <value>О программе</value>
+  </data>
+  <data name="Tray_BalloonTitle" xml:space="preserve">
+    <value>KeyMacro</value>
+  </data>
+  <data name="Tray_CloseToTrayText" xml:space="preserve">
+    <value>Приложение свёрнуто в трей. Используйте значок в трее или хоткей записи.</value>
+  </data>
+  <data name="Tray_CloseToTrayTitle" xml:space="preserve">
+    <value>KeyMacro продолжает работать</value>
+  </data>
+  <data name="Tray_DataRecovered" xml:space="preserve">
+    <value>Файл данных был повреждён. Загружена резервная копия.</value>
+  </data>
+  <data name="Tray_DataReset" xml:space="preserve">
+    <value>Файл данных был повреждён. Созданы данные по умолчанию.</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Выход</value>
+  </data>
+  <data name="Tray_HotkeyConflicts" xml:space="preserve">
+    <value>Не удалось зарегистрировать хоткеи: {0}</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Открыть</value>
+  </data>
+  <data name="Tray_Record" xml:space="preserve">
+    <value>Записать</value>
+  </data>
+  <data name="Tray_RecordingStarted" xml:space="preserve">
+    <value>Запись началась. Нажмите хоткей ещё раз, чтобы остановить.</value>
+  </data>
+  <data name="Tray_Settings" xml:space="preserve">
+    <value>Настройки</value>
+  </data>
+  <data name="Tray_Stop" xml:space="preserve">
+    <value>Остановить</value>
+  </data>
+  <data name="Tray_StopRecord" xml:space="preserve">
+    <value>Остановить запись</value>
+  </data>
+  <data name="Tray_Tooltip" xml:space="preserve">
+    <value>KeyMacro — макросов: {0}</value>
+  </data>
+  <data name="Validation_EmptyName" xml:space="preserve">
+    <value>У макроса должно быть название.</value>
+  </data>
+  <data name="Validation_InvalidDelay" xml:space="preserve">
+    <value>Пауза должна быть от 0 до {0} мс.</value>
+  </data>
+  <data name="Validation_InvalidKey" xml:space="preserve">
+    <value>Некорректная клавиша в шагах.</value>
+  </data>
+  <data name="Validation_NameTooLong" xml:space="preserve">
+    <value>Название длиннее {0} символов.</value>
+  </data>
+  <data name="Validation_NoActionSteps" xml:space="preserve">
+    <value>В макросе нет действий, только паузы.</value>
+  </data>
+  <data name="Validation_NoSteps" xml:space="preserve">
+    <value>В макросе нет шагов.</value>
+  </data>
+  <data name="Validation_RepeatCountOutOfRange" xml:space="preserve">
+    <value>Количество повторов должно быть от 1 до {0}.</value>
+  </data>
+  <data name="Validation_SpeedOutOfRange" xml:space="preserve">
+    <value>Скорость должна быть от 0.25 до 4.</value>
+  </data>
+  <data name="Validation_StartDelayOutOfRange" xml:space="preserve">
+    <value>Задержка старта должна быть от 0 до {0} мс.</value>
+  </data>
+  <data name="Validation_TextTooLong" xml:space="preserve">
+    <value>Текст длиннее {0} символов.</value>
+  </data>
+  <data name="Validation_TooManySteps" xml:space="preserve">
+    <value>Слишком много шагов (максимум {0}).</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Закрыть</value>
+  </data>
+  <data name="Window_Maximize" xml:space="preserve">
+    <value>Развернуть</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>Свернуть</value>
+  </data>
+  <data name="Window_Restore" xml:space="preserve">
+    <value>Восстановить</value>
+  </data>
+</root>

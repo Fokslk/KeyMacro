@@ -1,0 +1,557 @@
+<Window x:Class="KeyMacro.App.Views.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:controls="clr-namespace:KeyMacro.App.Controls"
+        xmlns:loc="clr-namespace:KeyMacro.App.Localization"
+        xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+        Title="{loc:Loc Settings_Title}"
+        Width="860"
+        Height="700"
+        MinWidth="720"
+        MinHeight="560"
+        WindowStyle="None"
+        ResizeMode="CanResize"
+        ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner"
+        Background="{DynamicResource WindowBackgroundBrush}"
+        TextElement.Foreground="{DynamicResource TextPrimaryBrush}">
+
+    <shell:WindowChrome.WindowChrome>
+        <shell:WindowChrome CaptionHeight="40"
+                            ResizeBorderThickness="6"
+                            CornerRadius="0"
+                            GlassFrameThickness="0"
+                            UseAeroCaptionButtons="False" />
+    </shell:WindowChrome.WindowChrome>
+
+    <Window.Resources>
+        <Style x:Key="SettingLabel" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+        </Style>
+
+        <Style x:Key="SettingHint" TargetType="TextBlock" BasedOn="{StaticResource HintText}">
+            <Setter Property="FontSize" Value="12" />
+            <Setter Property="Margin" Value="0,3,0,0" />
+        </Style>
+
+        <Style x:Key="SettingRow" TargetType="Border">
+            <Setter Property="Padding" Value="18,14" />
+        </Style>
+
+        <Style x:Key="SettingChoice" TargetType="ComboBox" BasedOn="{StaticResource {x:Type ComboBox}}">
+            <Setter Property="Width" Value="220" />
+        </Style>
+
+        <Style x:Key="SettingNumber" TargetType="TextBox" BasedOn="{StaticResource NumericTextBox}">
+            <Setter Property="Width" Value="120" />
+        </Style>
+    </Window.Resources>
+
+    <Border Background="{DynamicResource WindowBackgroundBrush}"
+            BorderBrush="{DynamicResource BorderStrongBrush}"
+            BorderThickness="1">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="40" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <!-- Title bar -->
+            <Border Grid.Row="0"
+                    Background="{DynamicResource TitleBarBrush}"
+                    BorderBrush="{DynamicResource TitleBarBorderBrush}"
+                    BorderThickness="0,0,0,1">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Orientation="Horizontal"
+                                Margin="14,0,0,0"
+                                VerticalAlignment="Center">
+                        <ContentControl Style="{StaticResource AppMarkControl}"
+                                        Width="22"
+                                        Height="22" />
+                        <TextBlock Text="{loc:Loc Settings_Title}"
+                                   FontFamily="{StaticResource DisplayFont}"
+                                   FontSize="13"
+                                   FontWeight="SemiBold"
+                                   VerticalAlignment="Center"
+                                   Margin="9,0,0,0" />
+                    </StackPanel>
+                    <Button Grid.Column="1"
+                            Style="{StaticResource WindowCloseButton}"
+                            Height="40"
+                            Click="OnCloseClick"
+                            ToolTip="{loc:Loc Window_Close}"
+                            AutomationProperties.Name="{loc:Loc Window_Close}"
+                            shell:WindowChrome.IsHitTestVisibleInChrome="True">
+                        <TextBlock Text="&#xE8BB;"
+                                   FontFamily="{StaticResource IconFont}"
+                                   FontSize="10" />
+                    </Button>
+                </Grid>
+            </Border>
+
+            <!-- Body -->
+            <Grid Grid.Row="1">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="188" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <Border Grid.Column="0"
+                        Background="{DynamicResource SidebarBrush}"
+                        BorderBrush="{DynamicResource BorderBrush}"
+                        BorderThickness="0,0,1,0">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="*" />
+                        </Grid.RowDefinitions>
+                        <ListBox x:Name="SectionList"
+                                 Grid.Row="0"
+                                 ItemContainerStyle="{StaticResource NavListItem}"
+                                 SelectionChanged="OnSectionChanged"
+                                 Padding="8,18,8,8"
+                                 AutomationProperties.Name="{loc:Loc Settings_Title}">
+                            <ListBoxItem Content="{loc:Loc Settings_General}" />
+                            <ListBoxItem Content="{loc:Loc Settings_Recording}" />
+                            <ListBoxItem Content="{loc:Loc Settings_Playback}" />
+                            <ListBoxItem Content="{loc:Loc Settings_Data}" />
+                        </ListBox>
+                    </Grid>
+                </Border>
+
+                <Grid Grid.Column="1" Background="{DynamicResource SurfaceBrush}">
+                    <!-- General -->
+                    <ScrollViewer x:Name="GeneralPanel"
+                                  VerticalScrollBarVisibility="Auto"
+                                  Padding="28,24,28,24">
+                        <StackPanel>
+                            <TextBlock Text="{loc:Loc Settings_General}" Style="{StaticResource PageTitle}" />
+                            <TextBlock Text="{loc:Loc Settings_GeneralHint}"
+                                       Style="{StaticResource HintText}"
+                                       Margin="0,4,0,0" />
+                            <Border Style="{StaticResource Panel}" Margin="0,16,0,0">
+                                <StackPanel>
+                                    <Border Style="{StaticResource SettingRow}">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel Margin="0,0,24,0">
+                                                <TextBlock Text="{loc:Loc Settings_StartWithWindows}" Style="{StaticResource SettingLabel}" />
+                                                <TextBlock Text="{loc:Loc Settings_AutostartHint}" Style="{StaticResource SettingHint}" />
+                                            </StackPanel>
+                                            <CheckBox x:Name="StartupCheck"
+                                                      Grid.Column="1"
+                                                      Style="{StaticResource SwitchCheckBox}"
+                                                      VerticalAlignment="Center"
+                                                      AutomationProperties.Name="{loc:Loc Settings_StartWithWindows}" />
+                                        </Grid>
+                                    </Border>
+                                    <Border Style="{StaticResource Divider}" Margin="18,0" />
+                                    <Border Style="{StaticResource SettingRow}">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel Margin="0,0,24,0">
+                                                <TextBlock Text="{loc:Loc Settings_MinimizeToTray}" Style="{StaticResource SettingLabel}" />
+                                                <TextBlock Text="{loc:Loc Settings_MinimizeHint}" Style="{StaticResource SettingHint}" />
+                                            </StackPanel>
+                                            <CheckBox x:Name="MinimizeCheck"
+                                                      Grid.Column="1"
+                                                      Style="{StaticResource SwitchCheckBox}"
+                                                      VerticalAlignment="Center"
+                                                      AutomationProperties.Name="{loc:Loc Settings_MinimizeToTray}" />
+                                        </Grid>
+                                    </Border>
+                                    <Border Style="{StaticResource Divider}" Margin="18,0" />
+                                    <Border Style="{StaticResource SettingRow}">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel Margin="0,0,24,0">
+                                                <TextBlock Text="{loc:Loc Settings_Theme}" Style="{StaticResource SettingLabel}" />
+                                                <TextBlock Text="{loc:Loc Settings_ThemeHint}" Style="{StaticResource SettingHint}" />
+                                            </StackPanel>
+                                            <ComboBox x:Name="ThemeBox"
+                                                      Grid.Column="1"
+                                                      Style="{StaticResource SettingChoice}"
+                                                      SelectedValuePath="Tag"
+                                                      AutomationProperties.Name="{loc:Loc Settings_Theme}">
+                                                <ComboBoxItem Content="{loc:Loc Settings_ThemeSystem}" Tag="system" />
+                                                <ComboBoxItem Content="{loc:Loc Settings_ThemeLight}" Tag="light" />
+                                                <ComboBoxItem Content="{loc:Loc Settings_ThemeDark}" Tag="dark" />
+                                            </ComboBox>
+                                        </Grid>
+                                    </Border>
+                                    <Border Style="{StaticResource Divider}" Margin="18,0" />
+                                    <Border Style="{StaticResource SettingRow}">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel Margin="0,0,24,0">
+                                                <TextBlock Text="{loc:Loc Settings_Language}" Style="{StaticResource SettingLabel}" />
+                                                <TextBlock Text="{loc:Loc Settings_LanguageHint}" Style="{StaticResource SettingHint}" />
+                                            </StackPanel>
+                                            <ComboBox x:Name="LanguageBox"
+                                                      Grid.Column="1"
+                                                      Style="{StaticResource SettingChoice}"
+                                                      SelectedValuePath="Tag"
+                                                      AutomationProperties.Name="{loc:Loc Settings_Language}">
+                                                <ComboBoxItem Content="{loc:Loc Settings_LanguageSystem}" Tag="system" />
+                                                <ComboBoxItem Content="{loc:Loc Settings_LanguageRussian}" Tag="ru" />
+                                                <ComboBoxItem Content="{loc:Loc Settings_LanguageEnglish}" Tag="en" />
+                                            </ComboBox>
+                                        </Grid>
+                                    </Border>
+                                </StackPanel>
+                            </Border>
+                        </StackPanel>
+                    </ScrollViewer>
+
+                    <!-- Recording -->
+                    <ScrollViewer x:Name="RecordingPanel"
+                                  VerticalScrollBarVisibility="Auto"
+                                  Padding="28,24,28,24"
+                                  Visibility="Collapsed">
+                        <StackPanel>
+                            <TextBlock Text="{loc:Loc Settings_Recording}" Style="{StaticResource PageTitle}" />
+                            <TextBlock Text="{loc:Loc Settings_RecordingHint}"
+                                       Style="{StaticResource HintText}"
+                                       Margin="0,4,0,0" />
+                            <Border Style="{StaticResource Panel}" Margin="0,16,0,0">
+                                <StackPanel>
+                                    <Border Style="{StaticResource SettingRow}">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <TextBlock Text="{loc:Loc Settings_RecordMouseMovement}"
+                                                       Style="{StaticResource SettingLabel}"
+                                                       Margin="0,0,24,0" />
+                                            <CheckBox x:Name="MouseMoveCheck"
+                                                      Grid.Column="1"
+                                                      Style="{StaticResource SwitchCheckBox}"
+                                                      VerticalAlignment="Center"
+                                                      AutomationProperties.Name="{loc:Loc Settings_RecordMouseMovement}" />
+                                        </Grid>
+                                    </Border>
+                                    <Border Style="{StaticResource Divider}" Margin="18,0" />
+                                    <Border Style="{StaticResource SettingRow}">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel Margin="0,0,24,0">
+                                                <TextBlock Text="{loc:Loc Settings_MouseThreshold}" Style="{StaticResource SettingLabel}" />
+                                                <TextBlock Text="{loc:Loc Settings_MouseThresholdHint}" Style="{StaticResource SettingHint}" />
+                                            </StackPanel>
+                                            <TextBox x:Name="ThresholdBox"
+                                                     Grid.Column="1"
+                                                     Style="{StaticResource SettingNumber}"
+                                                     AutomationProperties.Name="{loc:Loc Settings_MouseThreshold}" />
+                                        </Grid>
+                                    </Border>
+                                    <Border Style="{StaticResource Divider}" Margin="18,0" />
+                                    <Border Style="{StaticResource SettingRow}">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel Margin="0,0,24,0">
+                                                <TextBlock Text="{loc:Loc Settings_Countdown}" Style="{StaticResource SettingLabel}" />
+                                                <TextBlock Text="{loc:Loc Settings_CountdownHint}" Style="{StaticResource SettingHint}" />
+                                            </StackPanel>
+                                            <TextBox x:Name="CountdownBox"
+                                                     Grid.Column="1"
+                                                     Style="{StaticResource SettingNumber}"
+                                                     AutomationProperties.Name="{loc:Loc Settings_Countdown}" />
+                                        </Grid>
+                                    </Border>
+                                    <Border Style="{StaticResource Divider}" Margin="18,0" />
+                                    <Border Style="{StaticResource SettingRow}">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel Margin="0,0,24,0">
+                                                <TextBlock Text="{loc:Loc Settings_MaxDelay}" Style="{StaticResource SettingLabel}" />
+                                                <TextBlock Text="{loc:Loc Settings_MaxDelayHint}" Style="{StaticResource SettingHint}" />
+                                            </StackPanel>
+                                            <TextBox x:Name="MaxDelayBox"
+                                                     Grid.Column="1"
+                                                     Style="{StaticResource SettingNumber}"
+                                                     AutomationProperties.Name="{loc:Loc Settings_MaxDelay}" />
+                                        </Grid>
+                                    </Border>
+                                    <Border Style="{StaticResource Divider}" Margin="18,0" />
+                                    <Border Style="{StaticResource SettingRow}">
+                                        <StackPanel>
+                                            <Grid>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="*" />
+                                                    <ColumnDefinition Width="Auto" />
+                                                </Grid.ColumnDefinitions>
+                                                <StackPanel Margin="0,0,24,0">
+                                                    <TextBlock Text="{loc:Loc Settings_RecordHotkey}" Style="{StaticResource SettingLabel}" />
+                                                    <TextBlock Text="{loc:Loc Settings_RecordHotkeyHint}" Style="{StaticResource SettingHint}" />
+                                                </StackPanel>
+                                                <StackPanel Grid.Column="1" Orientation="Horizontal">
+                                                    <controls:HotkeyRecorder x:Name="RecordRecorder"
+                                                                             Width="180"
+                                                                             GestureChanged="OnRecordHotkeyChanged"
+                                                                             ValidationRequested="OnValidationRequested"
+                                                                             AutomationProperties.Name="{loc:Loc Settings_RecordHotkey}" />
+                                                    <Button Content="{loc:Loc Prompt_KeyClear}"
+                                                            Style="{StaticResource SmallGhostButton}"
+                                                            Margin="6,0,0,0"
+                                                            Click="OnClearRecordHotkeyClick" />
+                                                </StackPanel>
+                                            </Grid>
+                                            <TextBlock x:Name="RecordHotkeyHint"
+                                                       Style="{StaticResource SettingHint}"
+                                                       Foreground="{DynamicResource DangerBrush}"
+                                                       Margin="0,8,0,0"
+                                                       Visibility="Collapsed" />
+                                        </StackPanel>
+                                    </Border>
+                                </StackPanel>
+                            </Border>
+                        </StackPanel>
+                    </ScrollViewer>
+
+                    <!-- Playback -->
+                    <ScrollViewer x:Name="PlaybackPanel"
+                                  VerticalScrollBarVisibility="Auto"
+                                  Padding="28,24,28,24"
+                                  Visibility="Collapsed">
+                        <StackPanel>
+                            <TextBlock Text="{loc:Loc Settings_Playback}" Style="{StaticResource PageTitle}" />
+                            <TextBlock Text="{loc:Loc Settings_PlaybackHint}"
+                                       Style="{StaticResource HintText}"
+                                       Margin="0,4,0,0" />
+                            <Border Style="{StaticResource Panel}" Margin="0,16,0,0">
+                                <StackPanel>
+                                    <Border Style="{StaticResource SettingRow}">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel Margin="0,0,24,0">
+                                                <TextBlock Text="{loc:Loc Settings_DefaultStartDelay}" Style="{StaticResource SettingLabel}" />
+                                                <TextBlock Text="{loc:Loc Settings_DefaultStartDelayHint}" Style="{StaticResource SettingHint}" />
+                                            </StackPanel>
+                                            <TextBox x:Name="StartDelayBox"
+                                                     Grid.Column="1"
+                                                     Style="{StaticResource SettingNumber}"
+                                                     AutomationProperties.Name="{loc:Loc Settings_DefaultStartDelay}" />
+                                        </Grid>
+                                    </Border>
+                                    <Border Style="{StaticResource Divider}" Margin="18,0" />
+                                    <Border Style="{StaticResource SettingRow}">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel Margin="0,0,24,0">
+                                                <TextBlock Text="{loc:Loc Settings_DefaultSpeed}" Style="{StaticResource SettingLabel}" />
+                                                <TextBlock Text="{loc:Loc Settings_DefaultSpeedHint}" Style="{StaticResource SettingHint}" />
+                                            </StackPanel>
+                                            <Grid Grid.Column="1" Width="220">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="*" />
+                                                    <ColumnDefinition Width="56" />
+                                                </Grid.ColumnDefinitions>
+                                                <Slider x:Name="SpeedSlider"
+                                                        Minimum="0.25"
+                                                        Maximum="4"
+                                                        SmallChange="0.25"
+                                                        LargeChange="0.5"
+                                                        VerticalAlignment="Center"
+                                                        ValueChanged="OnSpeedChanged"
+                                                        AutomationProperties.Name="{loc:Loc Settings_DefaultSpeed}" />
+                                                <TextBlock x:Name="SpeedValueText"
+                                                           Grid.Column="1"
+                                                           HorizontalAlignment="Right"
+                                                           VerticalAlignment="Center"
+                                                           FontFamily="{StaticResource MonoFont}"
+                                                           FontSize="12"
+                                                           FontWeight="SemiBold"
+                                                           Foreground="{DynamicResource AccentBrush}" />
+                                            </Grid>
+                                        </Grid>
+                                    </Border>
+                                    <Border Style="{StaticResource Divider}" Margin="18,0" />
+                                    <Border Style="{StaticResource SettingRow}">
+                                        <StackPanel>
+                                            <Grid>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="*" />
+                                                    <ColumnDefinition Width="Auto" />
+                                                </Grid.ColumnDefinitions>
+                                                <StackPanel Margin="0,0,24,0">
+                                                    <TextBlock Text="{loc:Loc Settings_PanicHotkey}" Style="{StaticResource SettingLabel}" />
+                                                    <TextBlock Text="{loc:Loc Settings_PanicHint}" Style="{StaticResource SettingHint}" />
+                                                </StackPanel>
+                                                <StackPanel Grid.Column="1" Orientation="Horizontal">
+                                                    <controls:HotkeyRecorder x:Name="PanicRecorder"
+                                                                             Width="180"
+                                                                             GestureChanged="OnPanicHotkeyChanged"
+                                                                             ValidationRequested="OnValidationRequested"
+                                                                             AutomationProperties.Name="{loc:Loc Settings_PanicHotkey}" />
+                                                    <Button Content="{loc:Loc Prompt_KeyClear}"
+                                                            Style="{StaticResource SmallGhostButton}"
+                                                            Margin="6,0,0,0"
+                                                            Click="OnClearPanicHotkeyClick" />
+                                                </StackPanel>
+                                            </Grid>
+                                            <TextBlock x:Name="PanicHotkeyHint"
+                                                       Style="{StaticResource SettingHint}"
+                                                       Foreground="{DynamicResource WarningBrush}"
+                                                       Margin="0,8,0,0"
+                                                       Visibility="Collapsed" />
+                                        </StackPanel>
+                                    </Border>
+                                </StackPanel>
+                            </Border>
+                        </StackPanel>
+                    </ScrollViewer>
+
+                    <!-- Data -->
+                    <ScrollViewer x:Name="DataPanel"
+                                  VerticalScrollBarVisibility="Auto"
+                                  Padding="28,24,28,24"
+                                  Visibility="Collapsed">
+                        <StackPanel>
+                            <TextBlock Text="{loc:Loc Settings_Data}" Style="{StaticResource PageTitle}" />
+                            <TextBlock Text="{loc:Loc Settings_DataHint}"
+                                       Style="{StaticResource HintText}"
+                                       Margin="0,4,0,0" />
+                            <Border Style="{StaticResource Panel}" Margin="0,16,0,0">
+                                <StackPanel>
+                                    <Border Style="{StaticResource SettingRow}">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel Margin="0,0,24,0">
+                                                <TextBlock Text="{loc:Loc Settings_DataLocation}" Style="{StaticResource SettingHint}" />
+                                                <TextBlock x:Name="DataPathText"
+                                                           FontFamily="{StaticResource MonoFont}"
+                                                           FontSize="11"
+                                                           TextTrimming="CharacterEllipsis"
+                                                           Margin="0,5,0,0" />
+                                            </StackPanel>
+                                            <Button Grid.Column="1"
+                                                    Content="{loc:Loc Settings_OpenDataFolder}"
+                                                    Style="{StaticResource SmallButton}"
+                                                    Click="OnOpenDataClick" />
+                                        </Grid>
+                                    </Border>
+                                    <Border Style="{StaticResource Divider}" Margin="18,0" />
+                                    <Border Style="{StaticResource SettingRow}">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel Margin="0,0,24,0">
+                                                <TextBlock Text="{loc:Loc Settings_LogsLocation}" Style="{StaticResource SettingHint}" />
+                                                <TextBlock x:Name="LogsPathText"
+                                                           FontFamily="{StaticResource MonoFont}"
+                                                           FontSize="11"
+                                                           TextTrimming="CharacterEllipsis"
+                                                           Margin="0,5,0,0" />
+                                            </StackPanel>
+                                            <Button Grid.Column="1"
+                                                    Content="{loc:Loc Settings_OpenLogs}"
+                                                    Style="{StaticResource SmallButton}"
+                                                    Click="OnOpenLogsClick" />
+                                        </Grid>
+                                    </Border>
+                                    <Border Style="{StaticResource Divider}" Margin="18,0" />
+                                    <Border Style="{StaticResource SettingRow}">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel Margin="0,0,24,0">
+                                                <TextBlock Text="{loc:Loc Settings_ResetDefaults}" Style="{StaticResource SettingLabel}" />
+                                                <TextBlock Text="{loc:Loc Settings_ResetDefaultsHint}" Style="{StaticResource SettingHint}" />
+                                            </StackPanel>
+                                            <Button Grid.Column="1"
+                                                    Content="{loc:Loc Settings_ResetDefaults}"
+                                                    Style="{StaticResource GhostButton}"
+                                                    Click="OnResetDefaultsClick" />
+                                        </Grid>
+                                    </Border>
+                                </StackPanel>
+                            </Border>
+                        </StackPanel>
+                    </ScrollViewer>
+                </Grid>
+            </Grid>
+
+            <!-- Footer -->
+            <Border Grid.Row="2"
+                    Background="{DynamicResource StatusBarBrush}"
+                    BorderBrush="{DynamicResource BorderBrush}"
+                    BorderThickness="0,1,0,0"
+                    Padding="20,10">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <TextBlock x:Name="ErrorText"
+                               Style="{StaticResource HintText}"
+                               Foreground="{DynamicResource DangerBrush}"
+                               Margin="0,0,0,8"
+                               Visibility="Collapsed" />
+                    <Grid Grid.Row="1">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <Button Content="{loc:Loc Tray_About}"
+                                Style="{StaticResource GhostButton}"
+                                HorizontalAlignment="Left"
+                                Click="OnAboutClick" />
+                        <StackPanel Grid.Column="1" Orientation="Horizontal">
+                            <Button Content="{loc:Loc Common_Cancel}"
+                                    Style="{StaticResource SecondaryButton}"
+                                    IsCancel="True"
+                                    MinWidth="100"
+                                    Margin="0,0,8,0" />
+                            <Button Content="{loc:Loc Common_Save}"
+                                    Style="{StaticResource PrimaryButton}"
+                                    IsDefault="True"
+                                    MinWidth="120"
+                                    Click="OnSaveClick" />
+                        </StackPanel>
+                    </Grid>
+                </Grid>
+            </Border>
+        </Grid>
+    </Border>
+</Window>

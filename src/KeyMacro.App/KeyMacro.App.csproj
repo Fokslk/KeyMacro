@@ -1,0 +1,37 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>Assets\KeyMacro.ico</ApplicationIcon>
+    <AssemblyName>KeyMacro</AssemblyName>
+    <RootNamespace>KeyMacro.App</RootNamespace>
+    <Version>0.1.0</Version>
+    <NeutralResourcesLanguage>en</NeutralResourcesLanguage>
+    <SatelliteResourceLanguages>en;ru</SatelliteResourceLanguages>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <NoWarn>$(NoWarn);WFO0003</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Assets\KeyMacro.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\KeyMacro.Core\KeyMacro.Core.csproj" />
+    <ProjectReference Include="..\KeyMacro.Infrastructure\KeyMacro.Infrastructure.csproj" />
+    <ProjectReference Include="..\KeyMacro.Windows\KeyMacro.Windows.csproj" />
+  </ItemGroup>
+
+</Project>
